@@ -17,7 +17,6 @@ export const Paper = () => {
       <div
         className={css({
           width: "100%",
-          minHeight: "100dvh",
           display: "flex",
           alignItems: "stretch",
         })}

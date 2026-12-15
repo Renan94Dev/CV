@@ -1,6 +1,7 @@
 export type ExtraInfo = {
   value: string;
   icon: React.ElementType;
+  href?: string;
 };
 
 export type userExtraInfo = {

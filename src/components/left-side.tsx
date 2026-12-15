@@ -8,7 +8,6 @@ export const LeftSide = () => {
     <div
       className={css({
         minWidth: "265px",
-        minHeight: "100dvh",
         borderRight: "border_divider",
         backgroundColor: "left_side_color",
         paddingY: "2rem",
@@ -59,7 +58,13 @@ const UserInfo = () => {
       <div>
         <Item.icon />
       </div>
-      <span className={css({ fontSize: "xs" })}>{Item.value}</span>
+      {Item?.href
+        ? <a href={Item.href} className={css({ fontSize: "xs", textDecoration: "underline" })}>
+            {Item.value}
+          </a>
+        :
+          <span className={css({ fontSize: "xs" })}>{Item.value}</span>
+      }
     </div>
   ));
 };
