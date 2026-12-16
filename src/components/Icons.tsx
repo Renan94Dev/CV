@@ -8,9 +8,12 @@ import {
   MapPin,
   Smartphone,
   FileDown,
+  Contact2
 } from "lucide-react";
 
 const iconSize = 14;
+
+export const StatusIcon: React.ElementType = () => <Contact2 size={iconSize} />;
 
 export const WorldIcon: React.ElementType = () => <Globe2 size={iconSize} />;
 

@@ -6,7 +6,7 @@ import {
   LinkedInIcon,
   MapPinIcon,
   PhoneIcon,
-  WorldIcon,
+  StatusIcon,
 } from "@/components/Icons";
 import {
   Education,
@@ -17,33 +17,26 @@ import {
 } from "./types";
 
 export const userInfo: UserInfo = {
-  name: "Renan \n Odilon Pardal",
-  profession: "Software Engineer | Full-Stack Developer",
+  name: "Renan Odilon Pardal",
+  profession: "Software Engineer | Full-Stack Engineer",
   urlPic: "/pic.jpg",
   resume:
-    "Profissional de tecnologia com cerca de 9 anos de experiência em desenvolvimento Full-Stack, atuando com JavaScript, TypeScript, React.js, React-Native, Next.js, Node.js, NestJS, PHP e ASP.NET. Atualmente, expandindo minha atuação em Inteligência Artificial, com foco em IA Agêntica, desenvolvimento de agentes inteligentes, integração de LLMs e automação de processos. Apaixonado por tecnologia e pela construção de soluções inovadoras, eficientes e capazes de resolver problemas reais de negócio.",
-  extraInfo: {
-    nationality: {
-      value: "Brasileiro",
-      icon: WorldIcon,
-    },
-    location: {
-      value: "São José do Rio Preto/SP",
-      icon: MapPinIcon,
-    },
-    birthDate: {
-      value: "11 Out, 1994",
-      icon: BirthdayIcon,
-    },
+    "Engenheiro de software com cerca de 9 anos de experiência no desenvolvimento de aplicações web e sistemas corporativos, com atuação full-stack e foco em backend. Experiência em TypeScript, JavaScript, Node.js, NestJS, React, Next.js, ASP.NET, bancos de dados relacionais e NoSQL, mensageria e AWS. Também venho aprofundando meus conhecimentos em Agentic AI, com foco em orquestração de agentes, integração entre LLMs, Tool Calling e automação de processos com APIs externas.",
+    extraInfo: {
     email: {
       value: "rodilon10@gmail.com",
       icon: EmailIcon,
+      href: "mailto:rodilon10@gmail.com",
     },
     phone: {
       value: "(17) 98192-9092",
       icon: PhoneIcon,
-      href: "https://wa.me/"
+      href: "https://wa.me/5517981929092",
     },
+    location: {
+        value: "São José do Rio Preto/SP",
+        icon: MapPinIcon,
+      },
   },
 };
 
@@ -59,56 +52,69 @@ export const socialMedia: SocialMedia = [
     icon: GithubIcon,
   },
   {
-    label: "renan-portfolio-omega.vercel.app",
+    label: "portfólio",
     link: "https://renan-portfolio-omega.vercel.app/",
     icon: LinkIcon,
   },
 ];
 
 export const hardSkill: HardSkill = [
-  "OpenCode",
-  "Antigrativy",
-  "KiloCode",
-  "JavaScript",
-  "TypeScript",
-  "React.js",
-  "React-Native",
-  "Next.js",
-  "Node.js",
-  "Nest.js",
-  "Firebase",
-  "MongoDB",
-  "MySQL",
-  "PostgreSQL",
-  "S.O.L.I.D",
-  "Design Patterns",
-  "DDD",
-  "TDD",
-  "Clean Code",
-  "Clean Architecture",
-  "Hexagonal Architecture",
-  "Docker",
-  "Expo",
-  "Git",
-  "GitHub",
-  "BitBucket",
-  "WordPress",
-  "DNS, Domínios, SSL, FTP",
-  "Scrum",
-  "Kanban",
-  "Orms",
-  "Play Store",
-  "Apple Store",
-];
-
-export const softSkill: HardSkill = [
-  "Proatividade",
-  "Trabalho em equipe",
-  "Resiliência",
-  "Autocriatividade",
-  "Empatia",
-  "Empreendedorismo",
-  "Adaptabilidade",
+  {
+    category: "Back-end",
+    items: ["Node.js", "NestJS", "ASP.NET", "PHP", "TypeScript", "JavaScript"],
+  },
+  {
+    category: "Front-end e Mobile",
+    items: ["React.js", "Next.js", "React Native", "Expo"],
+  },
+  {
+    category: "Bancos de Dados",
+    items: ["PostgreSQL", "MongoDB", "MySQL", "Firebase"],
+  },
+  {
+    category: "Arquitetura",
+    items: [
+      "Clean Architecture",
+      "Hexagonal Architecture",
+      "Domain-Driven Design (DDD)",
+      "SOLID",
+      "Clean Code",
+    ],
+  },
+  {
+    category: "DevOps e Infraestrutura",
+    items: ["Docker", "AWS (ECS e EC2)", "CI/CD", "Git", "GitHub", "Bitbucket"],
+  },
+  {
+    category: "Mensageria e Integrações",
+    items: ["RabbitMQ", "APIs REST", "Integração entre sistemas"],
+  },
+  {
+    category: "IA e Engenharia de Agentes",
+    items: [
+      "Agentic AI",
+      "Integração com LLMs (OpenAI, Gemini, Claude, DeepSeek)",
+      "Orquestração de agentes e modelos",
+      "Sistemas multiagentes",
+      "Tool Calling / Function Calling",
+      "Engenharia de contexto",
+    ],
+  },
+  {
+    category: "Qualidade",
+    items: [
+      "Test-Driven Development (TDD)",
+      "Testes unitários",
+      "Revisão de código",
+    ],
+  },
+  {
+    category: "Metodologias",
+    items: [
+      "Scrum",
+      "Kanban",
+    ],
+  },
 ];
 
 export const experiences: Experiences = [
@@ -116,52 +122,52 @@ export const experiences: Experiences = [
     title: "Software Engineer",
     company: "Auto Avaliar",
     location: "Remoto",
-    startDate: "2026",
-    endDate: "2026",
+    startDate: "fev/2026",
+    endDate: "dez/2026",
     description:
-      "Atuo na equipe Manhattan, uma iniciativa focada em reconstruir o principal produto da empresa, responsável por cerca de 90% do faturamento. Tenho autonomia para propor novas abordagens de produto, arquitetura e tecnologia, repensando a solução atual para torná-la mais moderna, flexível e escalável. Participo diretamente da engenharia e arquitetura da nova plataforma, desde as decisões técnicas até o desenvolvimento da próxima geração do produto.",
+      "• Integrante da equipe Manhattan, responsável pela reconstrução do principal produto da Auto Avaliar, que responde por cerca de 90% do faturamento da empresa.\n• Atuação direta na engenharia e na arquitetura da nova plataforma, das decisões técnicas à implementação da próxima geração do produto.\n• Autonomia para propor abordagens de produto, arquitetura e tecnologia, com foco em modernização, escalabilidade e manutenibilidade.\n• Reestruturação da solução atual em uma base mais flexível e sustentável, preparada para a evolução contínua do produto.",
   },
   {
     title: "Software Engineer Pleno",
     company: "Konsi",
     location: "Remoto",
-    startDate: "2023",
-    endDate: "2025",
+    startDate: "set/2023",
+    endDate: "out/2025",
     description:
-      "Desenvolvimento e manutenção de APIs internas e CRM interno, análise e correções de bugs e implementações de novas features via protótipo Figma. ASP.NET/JavaScript/TypeScript - Scrum/Kanbam - AWS (ECS, EC2) - Testes unitários - Sentry - MongoDB - PostgreSQL - Docker - RabbitMQ - GIT - GitHub - CI/CD - Code Review.",
+      "• Desenvolvimento e manutenção de APIs e do CRM da empresa, utilizando ASP.NET, JavaScript e TypeScript.\n• Implementação de novas funcionalidades a partir de protótipos no Figma, em colaboração com as áreas de produto e design.\n• Modelagem e manutenção de dados em MongoDB e PostgreSQL.\n• Integração entre sistemas e processamento assíncrono de mensagens com RabbitMQ e APIs REST.\n• Deploy e operação em AWS (ECS e EC2), com Docker e pipelines de CI/CD.\n• Qualidade de software: testes unitários, revisão de código e monitoramento de erros com Sentry.\n• Investigação e correção de bugs, com atuação em times ágeis (Scrum e Kanban).",
   },
   {
-    title: "Desenvolvedor Web full-stack Pleno",
-    company: "Agência Maya Comunicação",
-    location: "São José Do Rio Preto/SP",
-    startDate: "2021",
-    endDate: "2023",
+    title: "Desenvolvedor Web Full-Stack Pleno",
+    company: "Autônomo - Agência Pluz",
+    location: "São José do Rio Preto/SP - Remoto",
+    startDate: "fev/2022",
+    endDate: "jan/2025",
     description:
-      "Sites institucionais, Landing Pages, Sites Wordpress, Lojas de e-commerces, Aplicações fullstack web, Desenvolvimento de scripts JavaScript, manutenção de sites e hospedagem.",
+      "• Prestação de serviços de desenvolvimento web full-stack para clientes da agência, com foco em sites institucionais, landing pages e lojas de e-commerce.\n• Desenvolvimento em WordPress e aplicações web, com manutenção e hospedagem das entregas.",
   },
   {
-    title: "Desenvolvedor Web full-stack Pleno",
-    company: "Agência Pluz",
-    location: "São José Do Rio Preto/SP - Remoto",
-    startDate: "2022",
-    endDate: "2025",
+    title: "Desenvolvedor Web Full-Stack Pleno",
+    company: "Autônomo - Agência Maya Comunicação",
+    location: "São José do Rio Preto/SP",
+    startDate: "out/2021",
+    endDate: "abr/2023",
     description:
-      "Prestação de serviços web como: Sites institucionais, Landing Pages, Sites Wordpress, Lojas de e-commerces, Aplicações fullstack web, manutenção de sites e hospedagem.",
+      "• Desenvolvimento full-stack de sites institucionais, landing pages e lojas de e-commerce para clientes da agência.\n• Implementação de sites em WordPress e de aplicações web com scripts JavaScript sob medida.\n• Manutenção das aplicações entregues, incluindo hospedagem, configuração de domínios e publicação.",
   },
   {
-    title: "Desenvolvedor web full-stack",
-    company: "Autonômo",
-    location: "São José Do Rio Preto/SP",
-    startDate: "2018",
-    endDate: "2026",
+    title: "Desenvolvedor Web Full-Stack",
+    company: "Autônomo",
+    location: "São José do Rio Preto/SP",
+    startDate: "jan/2018",
+    endDate: "jan/2026",
     description:
-      "Prestação de serviços web como: Sites institucionais, Landing Pages, Sites Wordpress, Lojas de e-commerces, Aplicações web, manutenção de sites e hospedagem.",
+      "• Atuação autônoma no desenvolvimento web full-stack para clientes de diferentes segmentos, com relacionamento direto e responsabilidade pela entrega.\n• Desenvolvimento de sites institucionais, landing pages, e-commerce e aplicações web em WordPress e JavaScript.\n• Manutenção e hospedagem das soluções após a entrega.",
   }
 ];
 
 export const educations: Education[] = [
   {
-    course: "Treinamento de SGSI - Gestão de Identidades e Acessos.",
+    course: "Treinamento em Inteligência Artificial - Gemini e Claude",
     institution: "Auto Avaliar",
     location: "Remoto",
     startDate: "2026",
@@ -169,7 +175,7 @@ export const educations: Education[] = [
     complete: "complete",
   },
   {
-    course: "Treinamento em segurança na era da IA.",
+    course: "Treinamento em Segurança na Era da IA",
     institution: "Auto Avaliar",
     location: "Remoto",
     startDate: "2026",
@@ -177,7 +183,7 @@ export const educations: Education[] = [
     complete: "complete",
   },
   {
-    course: "Treinamento de Inteligência Artificial - Gemini e Claude.",
+    course: "Treinamento em SGSI - Gestão de Identidades e Acessos",
     institution: "Auto Avaliar",
     location: "Remoto",
     startDate: "2026",
@@ -185,9 +191,9 @@ export const educations: Education[] = [
     complete: "complete",
   },
   {
-    course: "Ensino Médio Completo.",
+    course: "Ensino Médio Completo",
     institution: "E.E. Prof. Bento Abelaira Gomes",
-    location: "São José Do Rio Preto/SP",
+    location: "São José do Rio Preto/SP",
     startDate: "2004",
     endDate: "2012",
     complete: "complete",

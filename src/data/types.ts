@@ -5,11 +5,11 @@ export type ExtraInfo = {
 };
 
 export type userExtraInfo = {
-  nationality: ExtraInfo;
-  location: ExtraInfo;
-  birthDate: ExtraInfo;
+  status?: ExtraInfo;
+  birthDate?: ExtraInfo;
   email: ExtraInfo;
   phone: ExtraInfo;
+  location: ExtraInfo;
 };
 
 export type UserInfo = {
@@ -26,7 +26,12 @@ export type SocialMedia = {
   icon: React.ElementType;
 }[];
 
-export type HardSkill = string[];
+export type HardSkillGroup = {
+  category: string;
+  items: string[];
+};
+
+export type HardSkill = HardSkillGroup[];
 
 export type Experiences = {
   title: string;

@@ -1,4 +1,4 @@
-import { hardSkill, socialMedia, softSkill, userInfo } from "@/data/user";
+import { hardSkill, socialMedia, userInfo } from "@/data/user";
 import { css } from "styled-system/css";
 import { Divider } from "./divider";
 import { TopicTitle } from "./topic-title";
@@ -7,7 +7,7 @@ export const LeftSide = () => {
   return (
     <div
       className={css({
-        minWidth: "265px",
+        maxWidth: "250px",
         borderRight: "border_divider",
         backgroundColor: "left_side_color",
         paddingY: "2rem",
@@ -21,8 +21,6 @@ export const LeftSide = () => {
       <ContactInfo />
       <Divider />
       <HardSkillInfo />
-      <Divider />
-      <SoftSkillInfo />
     </div>
   );
 };
@@ -36,7 +34,7 @@ const ContactInfo = () => {
         },
       })}
     >
-      <TopicTitle>Informações</TopicTitle>
+      <TopicTitle>Contato</TopicTitle>
 
       <UserInfo />
       <SocialMediaInfo />
@@ -45,28 +43,40 @@ const ContactInfo = () => {
 };
 
 const UserInfo = () => {
-  return Object.values(userInfo.extraInfo).map((Item, index) => (
-    <div
-      key={`${index}`}
-      className={css({
-        display: "flex",
-        alignItems: "center",
-        gap: "0.4rem",
-        color: "gray.500",
-      })}
-    >
-      <div>
-        <Item.icon />
+  return Object.values(userInfo.extraInfo).map((Item, index) => {
+    const isExternal = Item.href?.startsWith("http");
+
+    return (
+      <div
+        key={`${index}`}
+        className={css({
+          display: "flex",
+          alignItems: "center",
+          gap: "0.4rem",
+          color: "gray.500",
+        })}
+      >
+        <div>
+          <Item.icon />
+        </div>
+        {Item?.href
+          ? <a
+              href={Item.href}
+              target={isExternal ? "_blank" : undefined}
+              rel={isExternal ? "noopener noreferrer" : undefined}
+              className={css({
+                fontSize: "xs",
+                textDecoration: "underline",
+              })}
+            >
+              {Item.value}
+            </a>
+          :
+            <span className={css({ fontSize: "xs" })}>{Item.value}</span>
+        }
       </div>
-      {Item?.href
-        ? <a href={Item.href} className={css({ fontSize: "xs", textDecoration: "underline" })}>
-            {Item.value}
-          </a>
-        :
-          <span className={css({ fontSize: "xs" })}>{Item.value}</span>
-      }
-    </div>
-  ));
+    );
+  });
 };
 
 const SocialMediaInfo = () => {
@@ -84,7 +94,12 @@ const SocialMediaInfo = () => {
       <span>
         <Item.icon />
       </span>
-      <a href={Item.link} className={css({ fontSize: "xs" })}>
+      <a
+        href={Item.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={css({ fontSize: "xs" })}
+      >
         {Item.label}
       </a>
     </div>
@@ -100,59 +115,33 @@ const HardSkillInfo = () => {
         },
       })}
     >
-      <TopicTitle>Hard Skill&apos;s</TopicTitle>
+      <TopicTitle>Competências técnicas</TopicTitle>
 
-      <ul
+      <div
         className={css({
-          listStyle: "disc",
-          paddingLeft: "1rem",
-          "&>li": {
-            paddingY: "0.2rem",
+          "&>*:not(:first-child)": {
+            marginY: "0.75rem",
           },
         })}
       >
-        {hardSkill.sort().map((skill, index) => (
-          <li
-            key={`${index}`}
-            className={css({ fontSize: "xs", color: "gray.500" })}
-          >
-            {skill}
-          </li>
-        ))}
-      </ul>
-    </div>
-  );
-};
+        {hardSkill.map((group) => (
+          <div key={group.category}>
+            <h4
+              className={css({
+                fontSize: "xs",
+                fontWeight: "bold",
+                paddingBottom: "0.15rem",
+              })}
+            >
+              {group.category}
+            </h4>
 
-const SoftSkillInfo = () => {
-  return (
-    <div
-      className={css({
-        "&>*:not(:first-child)": {
-          marginY: "1rem",
-        },
-      })}
-    >
-      <TopicTitle>Soft Skill&apos;s</TopicTitle>
-
-      <ul
-        className={css({
-          listStyle: "disc",
-          paddingLeft: "1rem",
-          "&>li": {
-            paddingY: "0.2rem",
-          },
-        })}
-      >
-        {softSkill.sort().map((skill, index) => (
-          <li
-            key={`${index}`}
-            className={css({ fontSize: "xs", color: "gray.500" })}
-          >
-            {skill}
-          </li>
+            <p className={css({ fontSize: "xs", color: "gray.500" })}>
+              {group.items.join(", ")}
+            </p>
+          </div>
         ))}
-      </ul>
+      </div>
     </div>
   );
 };

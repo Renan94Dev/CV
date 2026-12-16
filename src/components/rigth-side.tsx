@@ -52,7 +52,7 @@ const ExperienceInfo = () => {
         },
       })}
     >
-      <TopicTitle>Experiências</TopicTitle>
+      <TopicTitle>Experiência profissional</TopicTitle>
 
       <div
         className={css({
@@ -90,7 +90,13 @@ const ExperienceInfo = () => {
                   : experience.endDate}
               </p>
 
-              <p className={css({ fontSize: "xs", color: "gray.500" })}>
+              <p
+                className={css({
+                  fontSize: "xs",
+                  color: "gray.500",
+                  whiteSpace: "pre-line",
+                })}
+              >
                 {experience.description}
               </p>
             </div>

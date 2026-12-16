@@ -16,9 +16,15 @@ export const Header = () => {
         paddingX: "padding_x",
       })}
     >
-      <div>
-        <Profession />
+      <div
+        className={css({
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "flex-start",
+        })}
+      >
         <Name />
+        <Profession />
       </div>
 
       <PhotoInfo />
@@ -33,7 +39,7 @@ const Profession = () => {
         fontWeight: "medium",
         fontSize: "xs",
         textTransform: "uppercase",
-        paddingBottom: "0.4rem",
+        paddingTop: "0.4rem",
       })}
     >
       {userInfo.profession}

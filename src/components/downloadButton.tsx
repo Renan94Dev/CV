@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import ReactLoading from "react-loading";
 import { css } from "styled-system/css";
 import { DownloadFileIcon } from "./Icons";
@@ -22,15 +22,14 @@ const rootStyle = css({
 
 export const DownloadButton = () => {
   const [isLoading, setIsLoading] = useState(false);
+  const [isPdfRenderer, setIsPdfRenderer] = useState(false);
 
-  let userAgent = "";
+  useEffect(() => {
+    setIsPdfRenderer(window.navigator.userAgent.includes("Puppeteer"));
+  }, []);
 
-  if (window && typeof window !== "undefined") {
-    userAgent = window.navigator.userAgent;
-
-    if (userAgent.includes("Puppeteer")) {
-      return null;
-    }
+  if (isPdfRenderer) {
+    return null;
   }
 
   const getFile = async (event: React.MouseEvent<HTMLButtonElement>) => {

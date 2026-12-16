@@ -3,11 +3,11 @@ import { EducationStatus } from "@/data/types";
 export const getEducationStatus = (status: EducationStatus) => {
   switch (status) {
     case "complete":
-      return "completo";
+      return "concluído";
     case "incomplete":
       return "incompleto";
     case "studying":
-      return "estudando";
+      return "em andamento";
     default:
       return "unknown";
   }
@@ -24,21 +24,7 @@ export const reduceEducations = ({
   endDate,
   complete,
 }: ReduceEducationsProps) => {
-  const data = [startDate, endDate, complete];
+  const period = startDate === endDate ? startDate : `${startDate} – ${endDate}`;
 
-  return data.reduce((acc, curr, index) => {
-    if (index === 0) return curr;
-
-    if (curr === complete) {
-      curr = getEducationStatus(complete);
-    }
-
-    if (curr === "completo") {
-      return `completo em ${endDate}.`;
-    }
-
-    return acc + " - " + curr === complete
-      ? `${curr}.`
-      : `${startDate} - ${curr}`;
-  }, "");
+  return `${period} · ${getEducationStatus(complete)}`;
 };
