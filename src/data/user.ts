@@ -136,46 +136,46 @@ export const experiences: Experiences = [
     title: "Software Engineer",
     company: "Auto Avaliar",
     location: "Remoto",
-    startDate: "fev/2026",
-    endDate: "dez/2026",
+    startDate: "fevereiro/2026",
+    endDate: "dezembro/2026",
     description:
-      "• Integrante da equipe Manhattan, responsável pela reconstrução do principal produto da Auto Avaliar, que responde por cerca de 90% do faturamento da empresa.\n• Atuação direta na engenharia e na arquitetura da nova plataforma, das decisões técnicas à implementação da próxima geração do produto.\n• Autonomia para propor abordagens de produto, arquitetura e tecnologia, com foco em modernização, escalabilidade e manutenibilidade.\n• Reestruturação da solução atual em uma base mais flexível e sustentável, preparada para a evolução contínua do produto.",
+      "• Atuei na fase de concepção e arquitetura do novo produto da empresa, participando das decisões técnicas, estudos e desenho de diagramas da plataforma, com base em Clean Architecture.\n• Implementei features do SDK em desenvolvimento, incluindo um motor de renderização de SVG dinâmico.\n• Conduzi, em dupla com outro desenvolvedor, o estudo de mensageria, com bom resultado para as decisões de arquitetura do time.\n• Trabalho com Node.js e TypeScript, versionamento no Bitbucket e uso de Firebase.\n• Colaboração próxima com o time: Pull requests com pouco retrabalho e abertura para devolutivas técnicas.",
   },
   {
     title: "Software Engineer Pleno",
     company: "Konsi",
     location: "Remoto",
-    startDate: "set/2023",
-    endDate: "out/2025",
+    startDate: "setembro/2023",
+    endDate: "outubro/2025",
     description:
-      "• Desenvolvimento e manutenção de APIs e do CRM da empresa, utilizando ASP.NET, JavaScript e TypeScript.\n• Implementação de novas funcionalidades a partir de protótipos no Figma, em colaboração com as áreas de produto e design.\n• Modelagem e manutenção de dados em MongoDB e PostgreSQL.\n• Integração entre sistemas e processamento assíncrono de mensagens com RabbitMQ e APIs REST.\n• Deploy e operação em AWS (ECS e EC2), com Docker e pipelines de CI/CD.\n• Qualidade de software: testes unitários, revisão de código e monitoramento de erros com Sentry.\n• Investigação e correção de bugs, com atuação em times ágeis (Scrum e Kanban).",
+      "• Desenvolvimento e manutenção de APIs e do CRM da empresa com .NET MVC, Node.js, TypeScript e JavaScript.\n• Desenvolvimento de features que integravam um cron a uma API externa, processando cerca de 8.000 a 12.000 requisições por dia via RabbitMQ.\n• Criação de um simulador de crédito em tempo real com Next.js (BFF) e Server-Sent Events (SSE): à medida que as simulações chegavam via RabbitMQ, a tela era atualizada instantaneamente.\n• Desenvolvimento de grid de dados complexa em HTML/TailwindCSS, com sub-grids (componente sanfona), 2 timers por linha e até 400 linhas por página sem travar a interface, com cálculo de timers em Web Workers.\n• Modelagem e manutenção de dados em MongoDB e PostgreSQL.\n• Deploy e operação em AWS (ECS e EC2), com Docker e pipelines de CI/CD no GitHub.\n• Qualidade de software: testes unitários, revisão de código e monitoramento de erros com Sentry.\n• Investigação e correção de bugs, com atuação em times ágeis (Scrum e Kanban).",
   },
   {
     title: "Desenvolvedor Web Full-Stack Pleno",
     company: "Autônomo - Agência Pluz",
     location: "São José do Rio Preto/SP - Remoto",
-    startDate: "fev/2022",
-    endDate: "jan/2025",
+    startDate: "fevereiro/2022",
+    endDate: "janeiro/2025",
     description:
-      "• Prestação de serviços de desenvolvimento web full-stack para clientes da agência, com foco em sites institucionais, landing pages e lojas de e-commerce.\n• Desenvolvimento em WordPress e aplicações web, com manutenção e hospedagem das entregas.",
+      "• Prestação de serviços de desenvolvimento web full-stack para clientes da agência, com foco em sites institucionais, landing pages e lojas de e-commerce.\n• Desenvolvimento em PHP, WordPress, React.js, Next.js e aplicações web, com manutenção e hospedagem das entregas.",
   },
   {
     title: "Desenvolvedor Web Full-Stack Pleno",
     company: "Autônomo - Agência Maya Comunicação",
     location: "São José do Rio Preto/SP",
-    startDate: "out/2021",
-    endDate: "abr/2023",
+    startDate: "outubro/2021",
+    endDate: "abril/2023",
     description:
-      "• Desenvolvimento full-stack de sites institucionais, landing pages e lojas de e-commerce para clientes da agência.\n• Implementação de sites em WordPress e de aplicações web com scripts JavaScript sob medida.\n• Manutenção das aplicações entregues, incluindo hospedagem, configuração de domínios e publicação.",
+      "• Desenvolvimento full-stack de sites institucionais, landing pages e lojas de e-commerce para clientes da agência.\n• Implementação em PHP, WordPress, Next.js e aplicações web com scripts JavaScript sob medida.\n• Manutenção das aplicações entregues, incluindo hospedagem, configuração de domínios e publicação.",
   },
   {
     title: "Desenvolvedor Web Full-Stack",
     company: "Autônomo",
     location: "São José do Rio Preto/SP",
-    startDate: "jan/2018",
-    endDate: "jan/2026",
+    startDate: "janeiro/2018",
+    endDate: "janeiro/2026",
     description:
-      "• Atuação autônoma no desenvolvimento web full-stack para clientes de diferentes segmentos, com relacionamento direto e responsabilidade pela entrega.\n• Desenvolvimento de sites institucionais, landing pages, e-commerce e aplicações web em WordPress e JavaScript.\n• Manutenção e hospedagem das soluções após a entrega.",
+      "• Atuação autônoma no desenvolvimento web full-stack para clientes de diferentes segmentos, com relacionamento direto e responsabilidade pela entrega.\n• Desenvolvimento de sites institucionais, landing pages, e-commerce e aplicações web em WordPress, PHP, React.js, Next.js e JavaScript.\n• Manutenção e hospedagem das soluções após a entrega.",
   }
 ];
 
@@ -184,7 +184,7 @@ export const educations: Education[] = [
     course: "Ensino Médio Completo",
     institution: "E.E. Prof. Bento Abelaira Gomes",
     location: "São José do Rio Preto/SP",
-    startDate: "2004",
+    startDate: "2012",
     endDate: "2012",
     complete: "complete",
   },
