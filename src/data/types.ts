@@ -52,3 +52,11 @@ export type Education = {
   endDate: string;
   complete: EducationStatus;
 };
+
+export type Language = {
+  language: string;
+  level: string;
+  detail?: string;
+};
+
+export type Languages = Language[];

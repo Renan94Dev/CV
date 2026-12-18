@@ -1,4 +1,4 @@
-import { hardSkill, socialMedia, userInfo } from "@/data/user";
+import { hardSkill, languages, socialMedia, userInfo } from "@/data/user";
 import { css } from "styled-system/css";
 import { Divider } from "./divider";
 import { TopicTitle } from "./topic-title";
@@ -21,6 +21,8 @@ export const LeftSide = () => {
       <ContactInfo />
       <Divider />
       <HardSkillInfo />
+      <Divider />
+      <LanguagesInfo />
     </div>
   );
 };
@@ -140,6 +142,41 @@ const HardSkillInfo = () => {
               {group.items.join(", ")}
             </p>
           </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+const LanguagesInfo = () => {
+  return (
+    <div
+      className={css({
+        "&>*:not(:first-child)": {
+          marginY: "1rem",
+        },
+      })}
+    >
+      <TopicTitle>Idiomas</TopicTitle>
+
+      <div
+        className={css({
+          "&>*:not(:first-child)": {
+            marginY: "0.75rem",
+          },
+        })}
+      >
+        {languages.map((language) => (
+          <p key={language.language} className={css({ fontSize: "xs" })}>
+            <span className={css({ fontWeight: "medium" })}>
+              {language.language}
+            </span>
+            {" - "}
+            <span className={css({ color: "gray.500" })}>
+              {language.level}
+              {language.detail ? ` (${language.detail})` : ""}
+            </span>
+          </p>
         ))}
       </div>
     </div>

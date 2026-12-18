@@ -12,6 +12,7 @@ import {
   Education,
   Experiences,
   HardSkill,
+  Languages,
   SocialMedia,
   UserInfo,
 } from "./types";
@@ -114,6 +115,18 @@ export const hardSkill: HardSkill = [
       "Scrum",
       "Kanban",
     ],
+  },
+];
+
+export const languages: Languages = [
+  {
+    language: "Português (BR)",
+    level: "Nativo",
+  },
+  {
+    language: "Inglês",
+    level: "Avançado",
+    detail: "leitura técnica",
   },
 ];
 
