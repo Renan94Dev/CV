@@ -1,6 +1,6 @@
 import { css } from "styled-system/css";
 import { Divider } from "./divider";
-import { educations, experiences, userInfo } from "@/data/user";
+import { courses, educations, experiences, userInfo } from "@/data/user";
 import { TopicTitle } from "./topic-title";
 import { reduceEducations } from "@/utils/helpers";
 
@@ -21,6 +21,8 @@ export const RightSide = () => {
       <ResumeInfo />
       <Divider />
       <ExperienceInfo />
+      <Divider />
+      <CoursesInfo />
       <Divider />
       <EducationInfo />
     </div>
@@ -103,6 +105,47 @@ const ExperienceInfo = () => {
           );
         })}
       </div>
+    </div>
+  );
+};
+
+const CoursesInfo = () => {
+  return (
+    <div
+      className={css({
+        "&>*:not(:first-child)": {
+          marginY: "1rem",
+        },
+      })}
+    >
+      <TopicTitle>Cursos</TopicTitle>
+
+      {courses.map((course, index) => (
+        <div
+          key={`${index}`}
+          className={css({
+            "&>*:not(:first-child)": { marginY: "0.4rem" },
+          })}
+        >
+          <h3
+            className={css({
+              fontWeight: "medium",
+              textTransform: "uppercase",
+              fontSize: "xs",
+            })}
+          >
+            {course.course}
+          </h3>
+
+          <p className={css({ fontSize: "xs", fontWeight: "medium" })}>
+            {course.institution} - {course.location}.
+          </p>
+
+          <p className={css({ fontSize: "xs", fontWeight: "medium" })}>
+            {reduceEducations(course)}
+          </p>
+        </div>
+      ))}
     </div>
   );
 };

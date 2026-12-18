@@ -9,6 +9,7 @@ import {
   StatusIcon,
 } from "@/components/Icons";
 import {
+  Course,
   Education,
   Experiences,
   HardSkill,
@@ -238,6 +239,17 @@ export const experiences: Experiences = [
 
 export const educations: Education[] = [
   {
+    course: "Ensino Médio Completo",
+    institution: "E.E. Prof. Bento Abelaira Gomes",
+    location: "São José do Rio Preto/SP",
+    startDate: "2004",
+    endDate: "2012",
+    complete: "complete",
+  },
+];
+
+export const courses: Course[] = [
+  {
     course: "Treinamento em Inteligência Artificial - Gemini e Claude",
     institution: "Auto Avaliar",
     location: "Remoto",
@@ -259,14 +271,6 @@ export const educations: Education[] = [
     location: "Remoto",
     startDate: "2026",
     endDate: "2026",
-    complete: "complete",
-  },
-  {
-    course: "Ensino Médio Completo",
-    institution: "E.E. Prof. Bento Abelaira Gomes",
-    location: "São José do Rio Preto/SP",
-    startDate: "2004",
-    endDate: "2012",
     complete: "complete",
   },
 ];

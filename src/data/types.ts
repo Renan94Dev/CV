@@ -53,6 +53,15 @@ export type Education = {
   complete: EducationStatus;
 };
 
+export type Course = {
+  course: string;
+  institution: string;
+  location: string;
+  startDate: string;
+  endDate: string;
+  complete: EducationStatus;
+};
+
 export type Language = {
   language: string;
   level: string;
